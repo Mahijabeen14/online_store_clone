@@ -1,0 +1,368 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="/"><img src="./assets/amazon_logo.png" width="100" alt=""></a>
+        <div class="nav-country">
+            <img src="./assets/location_icon.png" height="20" alt="">
+            <div>
+                <p>Delivering to Peddapalli 505172</p>
+                <h1>Update your Location</h1>
+            </div>
+        </div>
+        <div class="nav-search">
+            <div class="nav-search-category">
+                <p>All</p>
+                <img src="./assets/dropdown_icon.png" height="12" alt="">
+            </div>
+            <input type="text" class="nav-search-input" placeholder="Search Amazon">
+            <img src="./assets/search_icon.png" class="nav-search-icon" alt="">
+        </div>
+        <div class="nav-language">
+                    <img src="https://flagsapi.com/US/flat/64.png" width="30px" alt="">
+                    <select name="from"></select>
+                    
+        </div>
+        <div class="nav-texts">
+            <p><a href="/login.html">Hello, sign in</a></p>
+            <h1>Account & Lists <img src="./assets/dropdown_icon.png" width="8px" alt=""> </h1>
+        </div>
+        <div class="nav-texts">
+            <h1>Returns</h1>
+            <h1>& Orders</h1>
+        </div>
+        <a href="/login.html" class="mobile-user-icon" style="display: none;">
+            <img src="./assets/user.png">
+        </a>
+        <a href="/cart.html" class="nav-cart">
+            <img src="./assets/cart_icon.png" width="35px" alt="">
+            <h4>Cart</h4>
+        </a>
+    </nav>
+    <div class="nav-bottom">
+        <div>
+            <img src="./assets/menu_icon.png" width="25px" alt="">
+            <p>All</p>
+        </div>
+        <p>Fresh</p>
+        <p>MX Player</p>
+        <p>Sell</p>
+        <p>Bestsellers</p>
+        <p>Today's Deals</p>
+        <p>Mobiles</p>
+        <p>Prime</p>
+        <p>Customer Service</p>
+        <p>Electronics</p>
+        <p>Fashion</p>
+        <p>New Releases</p>
+        <p>Home & Kitchen</p>
+        <p>Amazon Pay</p>
+    
+    </div>
+    <!-- Sidebar Menu -->
+<div id="sidebar" class="sidebar">
+  <div class="sidebar-header">
+    <h2>Browse Categories</h2>
+    <span id="closeSidebar">&times;</span>
+  </div>
+  <h3>Trending</h3>
+  <ul>
+    <li>Bestsellers</li>
+    <li>New Releases</li>
+    <li>Movers & Shakers</li>
+  </ul>
+    <h3>Digital Content & Devices</h3>
+  <ul>
+    <li>Echo & Alexa</li>
+    <li>Fire TV</li>
+    <li>Kindle eReaders & eBooks</li>
+    <li>Audible Audiobooks</li>
+    <li>Amazon Prime Video</li>
+    <li>Amazon Prime Music</li>
+  </ul>
+  <h3>Shop by Category</h3>
+  <ul>
+    <li>Electronics</li>
+    <li>Fashion</li>
+    <li>Books</li>
+    <li>Home & Kitchen</li>
+    <li>Sports</li>
+    <li>Beauty</li>
+    <li>Toys</li>
+    <li>Groceries</li>
+  </ul>
+  <h3>Help & Settings</h3>
+  <ul>
+    <li>Your account</li>
+    <li>Customer service</li>
+    <li>Sign in</li>
+  </ul>
+</div>
+
+<!-- Overlay -->
+<div id="overlay" class="overlay"></div>
+
+
+    <div class="header-slider" id="slider">
+        <a href="#" class="control_prev">&#129144</a>
+        <a href="#" class="control_next">&#129146</a>
+        <ul>
+            <img class="header-img" src="./assets/header1.jpg" alt="">
+            <img class="header-img" src="./assets/header2.jpg" alt="">
+            <img class="header-img" src="./assets/header3.jpg" alt="">
+            <img class="header-img" src="./assets/header5.jpg" alt="">
+            <img class="header-img" src="./assets/header6.jpg" alt="">
+        </ul>
+    </div>
+
+    <div class="header-box box-row">
+        <div class="box-col">
+            <h3>Fashion</h3>
+            <img src="https://64.media.tumblr.com/183da73c10a80748fc500e7170e81788/tumblr_op9j86u8rt1uepkqbo1_1280.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Home & Kitchen</h3>
+            <img src="https://m.media-amazon.com/images/I/8186KWYlvQL._AC_UL480_FMwebp_QL65_.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Toys & Gifts</h3>
+            <img src="https://m.media-amazon.com/images/I/71uAANYn4rL._AC_UL480_FMwebp_QL65_.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Electronics</h3>
+            <img src="https://tse2.mm.bing.net/th/id/OIP.tvF2SrSxWyRn3WtuQHMEfAHaHa?cb=thfvnextucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+            <a href="/">Shop More</a>
+        </div>
+    </div>
+
+    <div class="box-row">
+        <div class="box-col">
+            <h3>Grooming Products</h3>
+            <img src="./assets/box2-1.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Latest Devices</h3>
+            <img src="./assets/box2-2.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Pet Supplies</h3>
+            <img src="./assets/box2-3.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Furniture</h3>
+            <img src="https://th.bing.com/th/id/R.d00df4129504c4a594fb09d1782ff873?rik=s%2bFRuSdjyDyzUA&riu=http%3a%2f%2fmobileimages.lowes.com%2fproduct%2fconverted%2f500501%2f50050129.jpg&ehk=uFDAqIfwX17rtbbExbxFyMQBD%2f8tD02IxNqpR%2bErRZU%3d&risl=&pid=ImgRaw&r=0" alt="">
+            <a href="/">Shop More</a>
+        </div>
+    </div>
+
+
+
+
+    <div class="products-slider">
+        <h2>Best Sellers in Sports & Outdoors</h2>
+        <div class="products">
+            <a href="/product.html"><img src="./assets/product_img.jpg" alt=""></a>
+            <img src="./assets/product1-1.jpg" alt="">
+            <img src="./assets/product1-2.jpg" alt="">
+            <img src="./assets/product1-3.jpg" alt="">
+            <img src="./assets/product1-4.jpg" alt="">
+            <img src="./assets/product1-5.jpg" alt="">
+            <img src="./assets/product1-6.jpg" alt="">
+            <img src="./assets/product1-7.jpg" alt="">
+            <img src="./assets/product1-8.jpg" alt="">
+            <img src="./assets/product1-9.jpg" alt="">
+            <img src="./assets/product1-10.jpg" alt="">
+        </div>
+    </div>
+<div id="search-results" class="products-slider" style="display:none;">
+  <h2>Search Results</h2>
+  <div class="products" id="results-container"></div>
+</div>
+
+
+
+    <div class="box-row">
+        <div class="box-col">
+            <h3>Stationery</h3>
+            <img src="./assets/box3-1.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Laptops for study</h3>
+            <img src="./assets/box3-2.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Office chairs</h3>
+            <img src="./assets/box3-3.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+        <div class="box-col">
+            <h3>Gaming Monitor</h3>
+            <img src="./assets/box3-4.jpg" alt="">
+            <a href="/">Shop More</a>
+        </div>
+    </div>
+
+
+
+    <div class="products-slider-with-price">
+        <h2>Deals Under ₹1000</h2>
+        <div class="products">
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-1.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>699</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-2.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>599</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-3.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>749</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-4.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>449</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-5.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>659</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-6.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>599</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-7.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>749</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-8.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>749</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-9.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>749</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-10.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>799</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+            <div class="product-card">
+                <div class="product-img-container">
+                    <img src="./assets/product2-11.jpg" alt="">
+                </div>
+                <div class="product-offer">
+                    <p>27% off</p> <span>Deal</span>
+                </div>
+                <p class="product-price">₹ <span>899</span> List Price:$19.95</p>
+                <h4>This product is the best for you</h4>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="products-slider">
+        <h2>Best Sellers in Sports & Outdoors</h2>
+        <div class="products">
+            <img src="./assets/product1-1.jpg" alt="">
+            <img src="./assets/product1-2.jpg" alt="">
+            <img src="./assets/product1-3.jpg" alt="">
+            <img src="./assets/product1-4.jpg" alt="">
+            <img src="./assets/product1-5.jpg" alt="">
+            <img src="./assets/product1-6.jpg" alt="">
+            <img src="./assets/product1-7.jpg" alt="">
+            <img src="./assets/product1-8.jpg" alt="">
+            <img src="./assets/product1-9.jpg" alt="">
+            <img src="./assets/product1-10.jpg" alt="">
+        </div>
+    </div>
+
+
+    <footer>
+        <img src="./assets/amazon_logo.png" width="100" alt="">
+        <p>© 1996-2024, Amazon.com, Inc. or its affiliates</p>
+    </footer>
+    <script src="./countrylist.js"></script>
+    <script src="./products.js"></script>
+    <script src="./script.js"></script>
+    
+</body>
+
+</html>
